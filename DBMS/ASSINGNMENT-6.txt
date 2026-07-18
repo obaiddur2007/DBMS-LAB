@@ -1,0 +1,29 @@
+12. Change the size of Branch_state column.
+Ans- alter table bank_branch modify(branch_state char(20));
+
+13. Change the branch_name = Union where id = B003.
+Ans- update bank_branch set branch_name = 'UNION' where branch_id = 'B003';
+
+14. Change the state = Delhi of BOI branch.
+Ans- update bank_branch set branch_state = 'Delhi' where branch_name = 'BOI';
+
+15. Change the branch_open_date = 04-nov-2015 of Union branch.
+Ans- update bank_branch set branch_open_date = '04-nov-2015' where branch_name = 'UNION';
+
+16.Add column Pincode in branch.
+Ans- alter table bank_branch add(pincode number(6));
+
+17.Insert pincode = 360006 of Dena Bank.
+Ans- update bank_branch set pincode=360006 where branch_name='Dena Bank';
+
+18.Delete information of Branch having branch_open_date = 07-may-2011.
+Ans- delete from bank_branch where branch_open_date = '07-may-2011';
+
+19.Rename table Bank_Branch to Branch_master.
+Ans- rename bank_branch to branch_master;
+
+20.Display structure of Branch_master.
+Ans- desc branch_master;
+
+21.Create Branch_info from Branch_master.
+Ans- create table branch_info as select * from branch_master;

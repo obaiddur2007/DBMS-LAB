@@ -1,0 +1,35 @@
+1. Create above Table name as Person.
+ANS- create table person(person_id number(10), fname char(10), lname char(10), city char(10), salary number(15));
+
+2. Insert data shown in table.
+ANS- select * from person;
+
+3. Select information about Person_Id, Fname of the person.
+ANS- select person_id,fname from person;
+
+4. Display the list of person.
+ANS- select * from person;
+
+5. Sort the person by salary.
+ANS- select * from person order by salary;
+
+6. Display city from table with distinct values.
+ANS- select distinct city from person;
+
+7. Change the city of sandip from pune to kolkata.
+ANS- update person set city='kolkata' where fname='sandip' and city='pune';
+
+8. Display person whose Lname is “Prajapati”.
+ANS- select * from person where lname='Prajapati';
+
+9. Add new columns state, Birthdate and pincode into table.
+ANS- alter table person add(state char(10), birthdate date, pincode number(6));
+
+10. Display all information of person having salary more than 6000.
+ANS- select * from person where salary > 6000;
+
+11. Delete the person having salary less than 3000.
+ANS- delete from person where salary < 3000;
+
+12. Rename table from person to person_master.
+ANS- rename person to person_master;

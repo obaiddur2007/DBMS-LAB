@@ -1,0 +1,29 @@
+1. Give name of customers who are depositors having same branch city of mr.sunil. 
+ANS- SELECT D.CNAME FROM DEPOSIT D, BRANCH B WHERE D.BNAME = B.BNAME AND B.BCITY = (SELECT B2.BCITY FROM DEPOSIT D2, BRANCH B2 W D2.BNAME = B2.BNAME AND D2.CNAME = 'SUNIL);
+
+2. Give deposit details and loan details of customer in same city where pramod is living. 
+ANS- SELECT D.*, L.* FROM DEPOSIT D, BORROW L, CUSTOMERS C WHERE D.CNAME = L.CNAME AND D.CNAME = C.CNAME AND C.CITY = (SELECT CITY FROM CUSTOMERS WHERE CNAME = 'PRAMOD');
+
+3. Create a query to display the employee numbers and last names of all employees who earn more than the average salary. Sort the results in ascending order of salary. 
+ANS- SELECT EMPNO, ENAME, SAL FROM EMP WHERE SAL > (SELECT AVG(SAL) FROM EMP) ORDER BY SAL ASC;
+
+4. Display the last name and salary of every employee who reports to ford. 
+ANS- SELECT ENAME, SAL FROM EMP WHERE MGR = (SELECT EMPNO FROM EMP WHERE ENAME = 'FORD');
+
+5. Display the department number, name, and job for every employee in the Accounting department. 
+ANS- SELECT E.DEPTNO, E.ENAME, E.JOB FROM EMP E, DEPT D WHERE E.DEPTNO = D.DEPTNO AND D.DNAME = 'ACCOUNTING';
+
+6. Give name of customer who are borrowers and depositors and having living city nagpur 
+ANS- SELECT C.CNAME FROM CUSTOMERS C, DEPOSIT D, BORROW B WHERE C.CNAME = D.CNAME AND C.CNAME = B.CNAME AND C.CITY = 'NAGPUR';
+
+7. Give city as their city name of customers having same living branch.
+ANS- SELECT C.CNAME, C.CITY FROM CUSTOMERS C, DEPOSIT D, BRANCH B WHERE C.CNAME = D.CNAME AND D.BNAME = B.BNAME AND C.CITY = B.BCITY;
+
+8. Write a query to display the last name, department number, and department name for all employees. 
+ANS- SELECT E.ENAME, E.DEPTNO, D.DNAME FROM EMP E, DEPT D WHERE E.DEPTNO = D.DEPTNO;
+
+9. Create a unique listing of all jobs that are in department 30. Include the location of the department in the output.
+ANS- SELECT DISTINCT E.JOB, D.LOC FROM EMP E, DEPT D WHERE E.DEPTNO = D.DEPTNO AND E.DEPTNO = 30;
+
+10. Write a query to display the employee name, department number, and department name for all employees who work in CALCUTTA. 
+ANS- SELECT E.ENAME, E.DEPTNO, D.DNAME FROM EMP E, DEPT D WHERE E.DEPTNO = D.DEPTNO AND D.LOC = 'CALCUTTA';

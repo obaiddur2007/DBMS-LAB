@@ -1,0 +1,44 @@
+1. List total deposit from deposit.
+ANS- SELECT SUM(amount) FROM deposit;
+
+2. List total loan from karolbagh branch.
+ANS- SELECT SUM(amount) FROM borrow WHERE bname = 'karolbagh';
+
+3. Give maximum loan from branch vrce.
+ANS- SELECT MAX(amount) FROM borrow WHERE bname = 'vrce';
+
+4. Count total number of customers.
+ANS- SELECT COUNT(*) FROM customers;
+
+5. Count total number of customer's cities.
+ANS- SELECT COUNT(DISTINCT city) FROM customers;
+
+6. Create table supplier from employee with all the columns.
+ANS- CREATE TABLE supplier AS SELECT * FROM employee;
+
+7. Create table sup1 from employee with first two columns.
+ANS- CREATE TABLE sup1 AS SELECT emp_no, emp_name FROM employee;
+
+8. Create table sup2 from employee with no data.
+ANS- CREATE TABLE sup2 AS SELECT * FROM employee WHERE 1=2;
+
+9. Insert the data into sup2 from employee whose second character should be n and string should be 5 characters long in employee name field.
+ANS- INSERT INTO sup2 SELECT * FROM employee WHERE emp_name LIKE '_n__';
+
+10. Delete all the rows from sup1.
+ANS- DELETE FROM sup1;
+
+11. Delete the detail of supplier whose sup_no is 103.
+ANS- DELETE FROM supplier WHERE smp_no = 103;
+
+12. Rename the table sup2 to suplier_two.
+ANS- RENAME sup2 TO supplier_two;
+
+13. Destroy table sup1 with all the data.
+ANS- DROP TABLE sup1;
+
+14. Update the value dept_no to 10 where second character of emp. name is m.
+ANS- UPDATE employee SET dept_no = 10 WHERE emp_name LIKE '_m%';
+
+15. Update the value of employee name whose employee number is 103.
+ANS- UPDATE employee SET emp_name = 'NewName' WHERE emp_no = 103;

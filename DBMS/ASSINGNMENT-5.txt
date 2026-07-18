@@ -1,0 +1,32 @@
+1. Create above table with name Bank_Branch.
+Ans- create table bank_branch(branch_id varchar2(15), branch_name char(15), branch_address char(15), branch_city char(15), branch_state char(15), branch_open_date date);
+
+2. Insert given information into a table.
+Ans- insert into bank_branch values('&branch_id', '&branch_name','&branch_address','&branch_city','&branch_state','&branch_open_date');
+
+3. Display all information of Bank_Branch.
+Ans- select * from bank_branch;
+
+4. Display Branch_id of branch.
+Ans- select branch_id from bank_branch;
+
+5- Display Branch_id and Branch_address from Branch.
+Ans- select branch_id,branch_address from bank_branch;
+
+6. Display Branch_name, Branch_addess and Branch_city from branch table.
+Ans- select branch_name,branch_address,branch_city from bank_branch;
+
+7. Display Branch_city, Branch_state and Branch_open_date from Branch.
+Ans- select branch_city,branch_state,branch_open_date from bank_branch;
+
+8. Sort table by Branch_id.
+Ans- select * from bank_branch order by branch_id;
+
+9. Sort table by Branch_name.
+Ans- select * from bank_branch order by branch_name;
+
+10. Sort table by Branch_city.
+Ans- select * from bank_branch order by branch_city;
+
+11. Sort table by Branch_state.
+Ans- select * from bank_branch order by branch_state;
